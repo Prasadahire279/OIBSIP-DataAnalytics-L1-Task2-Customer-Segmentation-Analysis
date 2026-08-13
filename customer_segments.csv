@@ -1,0 +1,901 @@
+CustomerID,Recency,Frequency,Monetary,Cluster,Segment
+12000,205,2,66.28,1,Lapsed / Low-Value
+12001,83,5,237.79,0,Loyal Customers
+12002,95,2,68.59,3,At-Risk / Occasional
+12003,54,8,163.82,0,Loyal Customers
+12004,19,21,2225.31,2,Champions / VIP
+12005,171,2,41.31,3,At-Risk / Occasional
+12006,154,3,86.53999999999999,3,At-Risk / Occasional
+12007,159,3,67.39,3,At-Risk / Occasional
+12008,12,21,2142.7,2,Champions / VIP
+12009,70,9,405.58000000000004,0,Loyal Customers
+12010,86,5,361.12,0,Loyal Customers
+12011,184,1,37.47,1,Lapsed / Low-Value
+12012,118,7,217.98000000000002,0,Loyal Customers
+12013,158,2,68.49,3,At-Risk / Occasional
+12014,83,9,436.65,0,Loyal Customers
+12015,43,12,873.04,2,Champions / VIP
+12016,31,5,209.84,0,Loyal Customers
+12017,6,34,3897.36,2,Champions / VIP
+12018,156,2,39.970000000000006,3,At-Risk / Occasional
+12019,75,5,258.46,0,Loyal Customers
+12020,161,3,127.07000000000001,3,At-Risk / Occasional
+12021,137,8,210.26999999999998,0,Loyal Customers
+12022,309,1,2.36,1,Lapsed / Low-Value
+12023,150,3,113.69000000000001,3,At-Risk / Occasional
+12024,144,2,130.91,3,At-Risk / Occasional
+12025,40,11,596.96,0,Loyal Customers
+12026,116,6,363.26,0,Loyal Customers
+12027,24,18,3129.25,2,Champions / VIP
+12028,78,13,678.19,0,Loyal Customers
+12029,108,6,227.17000000000002,0,Loyal Customers
+12030,241,2,119.53,1,Lapsed / Low-Value
+12031,234,1,49.34,1,Lapsed / Low-Value
+12032,60,13,963.8199999999999,2,Champions / VIP
+12033,73,6,388.95,0,Loyal Customers
+12034,95,6,371.98,0,Loyal Customers
+12035,54,17,1979.03,2,Champions / VIP
+12036,8,22,3155.95,2,Champions / VIP
+12037,93,7,373.24,0,Loyal Customers
+12038,49,17,1208.63,2,Champions / VIP
+12039,107,4,447.11,0,Loyal Customers
+12040,100,5,290.25,0,Loyal Customers
+12041,155,3,41.94,3,At-Risk / Occasional
+12042,159,3,63.47,3,At-Risk / Occasional
+12043,54,17,1469.01,2,Champions / VIP
+12044,140,3,116.56,3,At-Risk / Occasional
+12045,130,3,59.29,3,At-Risk / Occasional
+12046,71,6,275.74,0,Loyal Customers
+12047,49,13,734.21,2,Champions / VIP
+12048,114,9,413.45,0,Loyal Customers
+12049,13,19,2201.75,2,Champions / VIP
+12050,19,16,1348.94,2,Champions / VIP
+12051,2,25,3858.76,2,Champions / VIP
+12052,129,3,51.779999999999994,3,At-Risk / Occasional
+12053,107,4,216.92999999999998,0,Loyal Customers
+12054,61,2,91.08,3,At-Risk / Occasional
+12055,142,3,33.44,3,At-Risk / Occasional
+12056,108,6,297.27,0,Loyal Customers
+12057,96,6,189.79,0,Loyal Customers
+12058,35,23,2933.83,2,Champions / VIP
+12059,11,27,4232.17,2,Champions / VIP
+12060,66,7,391.01,0,Loyal Customers
+12061,89,8,343.07,0,Loyal Customers
+12062,95,3,219.36,0,Loyal Customers
+12063,123,3,59.16,3,At-Risk / Occasional
+12064,95,9,424.02,0,Loyal Customers
+12065,155,5,76.59,3,At-Risk / Occasional
+12066,53,6,118.54,0,Loyal Customers
+12067,58,11,839.42,2,Champions / VIP
+12068,4,33,3427.59,2,Champions / VIP
+12069,75,7,305.59,0,Loyal Customers
+12070,36,11,860.37,2,Champions / VIP
+12071,152,6,305.85,0,Loyal Customers
+12072,168,2,55.45,3,At-Risk / Occasional
+12073,21,16,1172.63,2,Champions / VIP
+12074,1,32,3559.56,2,Champions / VIP
+12075,64,15,1261.27,2,Champions / VIP
+12076,28,10,708.3000000000001,2,Champions / VIP
+12077,107,8,336.57,0,Loyal Customers
+12078,67,6,173.97,0,Loyal Customers
+12079,139,3,119.38,3,At-Risk / Occasional
+12080,83,7,449.57,0,Loyal Customers
+12081,83,9,361.96999999999997,0,Loyal Customers
+12082,104,2,63.18,3,At-Risk / Occasional
+12083,22,17,1345.05,2,Champions / VIP
+12084,16,32,4029.58,2,Champions / VIP
+12085,15,28,2577.02,2,Champions / VIP
+12086,134,2,104.5,3,At-Risk / Occasional
+12087,126,7,418.78,0,Loyal Customers
+12088,57,15,1122.18,2,Champions / VIP
+12089,65,4,136.2,0,Loyal Customers
+12090,47,15,1395.18,2,Champions / VIP
+12091,104,8,370.04,0,Loyal Customers
+12092,115,8,409.59,0,Loyal Customers
+12093,147,4,183.07999999999998,3,At-Risk / Occasional
+12094,46,11,891.76,2,Champions / VIP
+12095,54,9,492.04,0,Loyal Customers
+12096,89,7,285.62,0,Loyal Customers
+12097,26,19,2833.43,2,Champions / VIP
+12098,17,24,4695.45,2,Champions / VIP
+12099,280,1,25.990000000000002,1,Lapsed / Low-Value
+12100,191,1,38.800000000000004,1,Lapsed / Low-Value
+12101,56,4,179.62,0,Loyal Customers
+12102,28,14,944.58,2,Champions / VIP
+12103,286,1,29.25,1,Lapsed / Low-Value
+12104,185,2,34.41,3,At-Risk / Occasional
+12105,102,3,37.410000000000004,3,At-Risk / Occasional
+12106,128,8,522.63,0,Loyal Customers
+12107,36,12,649.26,2,Champions / VIP
+12108,8,28,3870.31,2,Champions / VIP
+12109,254,2,71.02,1,Lapsed / Low-Value
+12110,77,6,288.08,0,Loyal Customers
+12111,21,12,994.98,2,Champions / VIP
+12112,63,12,865.8,2,Champions / VIP
+12113,90,8,280.34,0,Loyal Customers
+12114,81,14,1144.88,2,Champions / VIP
+12115,160,3,66.85,3,At-Risk / Occasional
+12116,166,2,98.39,3,At-Risk / Occasional
+12117,226,2,49.85,1,Lapsed / Low-Value
+12118,93,5,520.5,0,Loyal Customers
+12119,85,7,230.85,0,Loyal Customers
+12120,103,8,436.08,0,Loyal Customers
+12121,74,6,217.79,0,Loyal Customers
+12122,20,21,2069.18,2,Champions / VIP
+12123,106,9,449.54,0,Loyal Customers
+12124,23,31,3548.69,2,Champions / VIP
+12125,123,4,225.60999999999999,0,Loyal Customers
+12126,59,17,1077.03,2,Champions / VIP
+12127,38,26,2989.94,2,Champions / VIP
+12128,39,28,4468.56,2,Champions / VIP
+12129,119,7,507.72,0,Loyal Customers
+12130,60,16,1278.04,2,Champions / VIP
+12131,249,2,103.27,1,Lapsed / Low-Value
+12132,110,6,221.43,0,Loyal Customers
+12133,28,14,1208.42,2,Champions / VIP
+12134,102,4,160.12,0,Loyal Customers
+12135,30,19,2033.81,2,Champions / VIP
+12136,292,1,3.5300000000000002,1,Lapsed / Low-Value
+12137,65,9,317.77,0,Loyal Customers
+12138,203,2,70.92,1,Lapsed / Low-Value
+12139,23,20,2596.7799999999997,2,Champions / VIP
+12140,65,8,338.32,0,Loyal Customers
+12141,58,3,159.93,0,Loyal Customers
+12142,190,1,47.089999999999996,1,Lapsed / Low-Value
+12143,74,9,502.21,0,Loyal Customers
+12144,100,8,590.75,0,Loyal Customers
+12145,51,14,870.68,2,Champions / VIP
+12146,40,14,1173.2,2,Champions / VIP
+12147,98,9,419.12,0,Loyal Customers
+12148,90,6,410.8,0,Loyal Customers
+12149,24,25,3195.27,2,Champions / VIP
+12150,163,3,119.48,3,At-Risk / Occasional
+12151,108,3,70.81,3,At-Risk / Occasional
+12152,23,34,3830.14,2,Champions / VIP
+12153,132,9,452.06,0,Loyal Customers
+12154,8,27,2917.2,2,Champions / VIP
+12155,76,9,410.4,0,Loyal Customers
+12156,55,16,1297.33,2,Champions / VIP
+12157,140,7,294.83,0,Loyal Customers
+12158,131,3,165.43,3,At-Risk / Occasional
+12159,154,3,43.72,3,At-Risk / Occasional
+12160,25,24,2822.34,2,Champions / VIP
+12161,225,2,97.17,1,Lapsed / Low-Value
+12162,45,16,1258.78,2,Champions / VIP
+12163,13,31,3225.07,2,Champions / VIP
+12164,78,4,176.5,0,Loyal Customers
+12165,71,8,162.01,0,Loyal Customers
+12166,102,2,57.55,3,At-Risk / Occasional
+12167,227,3,76.28,1,Lapsed / Low-Value
+12168,38,17,1733.84,2,Champions / VIP
+12169,271,2,67.34,1,Lapsed / Low-Value
+12170,24,17,1052.64,2,Champions / VIP
+12171,87,7,252.39,0,Loyal Customers
+12172,48,11,509.81,0,Loyal Customers
+12173,240,2,37.0,1,Lapsed / Low-Value
+12174,42,12,495.51,0,Loyal Customers
+12175,31,23,2809.0,2,Champions / VIP
+12176,87,8,341.63,0,Loyal Customers
+12177,210,2,33.25,1,Lapsed / Low-Value
+12178,173,3,162.78,3,At-Risk / Occasional
+12179,129,3,83.33,3,At-Risk / Occasional
+12180,173,2,31.72,3,At-Risk / Occasional
+12181,88,2,132.26,3,At-Risk / Occasional
+12182,29,8,317.43,0,Loyal Customers
+12183,48,10,679.02,0,Loyal Customers
+12184,133,3,55.29,3,At-Risk / Occasional
+12185,117,7,247.93,0,Loyal Customers
+12186,171,5,155.75,3,At-Risk / Occasional
+12187,31,30,4120.49,2,Champions / VIP
+12188,182,2,28.16,3,At-Risk / Occasional
+12189,92,10,934.23,0,Loyal Customers
+12190,321,1,32.150000000000006,1,Lapsed / Low-Value
+12191,73,13,889.07,2,Champions / VIP
+12192,31,32,2916.56,2,Champions / VIP
+12193,112,2,77.89,3,At-Risk / Occasional
+12194,19,15,1066.58,2,Champions / VIP
+12195,45,15,822.68,2,Champions / VIP
+12196,75,9,428.78,0,Loyal Customers
+12197,81,2,84.84,3,At-Risk / Occasional
+12198,32,12,823.5799999999999,2,Champions / VIP
+12199,35,13,738.41,2,Champions / VIP
+12200,154,3,87.39,3,At-Risk / Occasional
+12201,221,2,55.22,1,Lapsed / Low-Value
+12202,90,9,323.99,0,Loyal Customers
+12203,36,21,2960.35,2,Champions / VIP
+12204,20,32,3615.36,2,Champions / VIP
+12205,45,12,821.4200000000001,2,Champions / VIP
+12206,19,26,2922.65,2,Champions / VIP
+12207,104,4,220.56,0,Loyal Customers
+12208,29,23,1960.1200000000001,2,Champions / VIP
+12209,104,7,274.88,0,Loyal Customers
+12210,46,9,478.07,0,Loyal Customers
+12211,85,7,253.73000000000002,0,Loyal Customers
+12212,48,14,655.2,2,Champions / VIP
+12213,147,2,37.9,3,At-Risk / Occasional
+12214,163,2,54.209999999999994,3,At-Risk / Occasional
+12215,149,2,34.51,3,At-Risk / Occasional
+12216,15,18,2227.04,2,Champions / VIP
+12217,6,18,2527.39,2,Champions / VIP
+12218,243,2,46.66,1,Lapsed / Low-Value
+12219,69,7,354.21,0,Loyal Customers
+12220,48,12,825.28,2,Champions / VIP
+12221,108,8,370.78000000000003,0,Loyal Customers
+12222,124,4,293.34000000000003,0,Loyal Customers
+12223,254,2,68.52,1,Lapsed / Low-Value
+12224,28,15,1231.65,2,Champions / VIP
+12225,140,2,38.99,3,At-Risk / Occasional
+12226,1,20,2693.55,2,Champions / VIP
+12227,161,7,277.71999999999997,0,Loyal Customers
+12228,98,7,263.21,0,Loyal Customers
+12229,31,30,3252.7,2,Champions / VIP
+12230,6,33,5277.57,2,Champions / VIP
+12231,86,6,429.16,0,Loyal Customers
+12232,302,1,15.48,1,Lapsed / Low-Value
+12233,80,9,549.87,0,Loyal Customers
+12234,239,2,81.47,1,Lapsed / Low-Value
+12235,130,3,61.1,3,At-Risk / Occasional
+12236,112,4,316.09,0,Loyal Customers
+12237,188,2,87.84,3,At-Risk / Occasional
+12238,30,21,3027.09,2,Champions / VIP
+12239,16,30,2933.76,2,Champions / VIP
+12240,129,2,48.82,3,At-Risk / Occasional
+12241,119,2,28.07,3,At-Risk / Occasional
+12242,35,11,777.07,2,Champions / VIP
+12243,144,4,125.83,3,At-Risk / Occasional
+12244,70,7,191.95,0,Loyal Customers
+12245,124,3,102.99000000000001,3,At-Risk / Occasional
+12246,147,5,234.41,0,Loyal Customers
+12247,101,8,342.72,0,Loyal Customers
+12248,162,6,158.25,3,At-Risk / Occasional
+12249,172,5,230.09,3,At-Risk / Occasional
+12250,89,6,227.78,0,Loyal Customers
+12251,154,3,54.39,3,At-Risk / Occasional
+12252,83,8,349.91,0,Loyal Customers
+12253,35,17,1373.93,2,Champions / VIP
+12254,37,15,962.12,2,Champions / VIP
+12255,127,2,29.44,3,At-Risk / Occasional
+12256,134,2,51.99,3,At-Risk / Occasional
+12257,21,31,3638.5,2,Champions / VIP
+12258,12,23,2653.31,2,Champions / VIP
+12259,93,5,267.41,0,Loyal Customers
+12260,52,23,3677.98,2,Champions / VIP
+12261,33,3,322.78,0,Loyal Customers
+12262,18,11,626.25,2,Champions / VIP
+12263,37,18,2667.91,2,Champions / VIP
+12264,310,1,11.2,1,Lapsed / Low-Value
+12265,58,14,1263.3,2,Champions / VIP
+12266,61,17,1298.83,2,Champions / VIP
+12267,61,12,1078.09,2,Champions / VIP
+12268,6,28,3929.53,2,Champions / VIP
+12269,23,29,3385.13,2,Champions / VIP
+12270,25,24,3108.52,2,Champions / VIP
+12271,58,11,687.1,0,Loyal Customers
+12272,8,33,4111.34,2,Champions / VIP
+12273,46,7,561.57,0,Loyal Customers
+12274,82,8,508.83000000000004,0,Loyal Customers
+12275,80,6,256.82,0,Loyal Customers
+12276,61,15,891.55,2,Champions / VIP
+12277,125,6,377.31,0,Loyal Customers
+12278,135,2,117.12,3,At-Risk / Occasional
+12279,181,2,58.65,3,At-Risk / Occasional
+12280,16,19,2807.81,2,Champions / VIP
+12281,73,12,995.89,2,Champions / VIP
+12282,68,10,923.07,0,Loyal Customers
+12283,21,13,984.65,2,Champions / VIP
+12284,82,7,277.09,0,Loyal Customers
+12285,61,7,272.51,0,Loyal Customers
+12286,36,28,3558.96,2,Champions / VIP
+12287,98,9,369.14,0,Loyal Customers
+12288,107,9,347.6,0,Loyal Customers
+12289,30,26,2480.33,2,Champions / VIP
+12290,164,3,72.8,3,At-Risk / Occasional
+12291,29,30,3320.17,2,Champions / VIP
+12292,190,2,24.990000000000002,1,Lapsed / Low-Value
+12293,30,31,4446.39,2,Champions / VIP
+12294,152,3,72.78,3,At-Risk / Occasional
+12295,273,1,4.21,1,Lapsed / Low-Value
+12296,245,2,80.8,1,Lapsed / Low-Value
+12297,191,2,45.12,3,At-Risk / Occasional
+12298,145,2,80.2,3,At-Risk / Occasional
+12299,125,7,340.33000000000004,0,Loyal Customers
+12300,153,3,89.10000000000001,3,At-Risk / Occasional
+12301,8,26,4003.67,2,Champions / VIP
+12302,133,6,378.54,0,Loyal Customers
+12303,75,7,299.23,0,Loyal Customers
+12304,110,3,120.91,3,At-Risk / Occasional
+12305,145,8,479.6,0,Loyal Customers
+12306,65,5,232.93,0,Loyal Customers
+12307,87,8,278.15999999999997,0,Loyal Customers
+12308,44,11,913.51,2,Champions / VIP
+12309,11,29,4180.96,2,Champions / VIP
+12310,56,7,504.76,0,Loyal Customers
+12311,116,4,337.84000000000003,0,Loyal Customers
+12312,47,16,1700.71,2,Champions / VIP
+12313,94,8,317.14,0,Loyal Customers
+12314,68,9,259.45,0,Loyal Customers
+12315,65,12,955.36,2,Champions / VIP
+12316,113,5,349.78,0,Loyal Customers
+12317,104,8,472.2,0,Loyal Customers
+12318,31,15,1164.03,2,Champions / VIP
+12319,227,2,53.29,1,Lapsed / Low-Value
+12320,283,1,5.5200000000000005,1,Lapsed / Low-Value
+12321,84,6,412.07,0,Loyal Customers
+12322,90,11,583.79,0,Loyal Customers
+12323,102,5,283.55,0,Loyal Customers
+12324,181,3,73.8,3,At-Risk / Occasional
+12325,41,4,197.24,0,Loyal Customers
+12326,155,3,114.63,3,At-Risk / Occasional
+12327,120,4,304.03,0,Loyal Customers
+12328,129,6,234.55,0,Loyal Customers
+12329,30,15,854.26,2,Champions / VIP
+12330,105,2,93.10000000000001,3,At-Risk / Occasional
+12331,58,11,619.2,0,Loyal Customers
+12332,77,9,438.61,0,Loyal Customers
+12333,148,3,173.59,3,At-Risk / Occasional
+12334,19,31,3571.55,2,Champions / VIP
+12335,128,5,88.52,3,At-Risk / Occasional
+12336,16,20,2284.01,2,Champions / VIP
+12337,106,2,37.89,3,At-Risk / Occasional
+12338,14,23,2451.69,2,Champions / VIP
+12339,249,2,25.76,1,Lapsed / Low-Value
+12340,19,26,3423.14,2,Champions / VIP
+12341,210,2,45.02,1,Lapsed / Low-Value
+12342,199,2,87.5,3,At-Risk / Occasional
+12343,76,8,407.19,0,Loyal Customers
+12344,142,2,97.57000000000001,3,At-Risk / Occasional
+12345,198,3,46.46000000000001,3,At-Risk / Occasional
+12346,310,1,48.79,1,Lapsed / Low-Value
+12347,29,13,1106.28,2,Champions / VIP
+12348,85,9,478.19,0,Loyal Customers
+12349,22,24,3013.81,2,Champions / VIP
+12350,78,6,343.82,0,Loyal Customers
+12351,37,14,875.03,2,Champions / VIP
+12352,95,5,273.46,0,Loyal Customers
+12353,139,6,332.17,0,Loyal Customers
+12354,60,4,209.95,0,Loyal Customers
+12355,86,5,214.07999999999998,0,Loyal Customers
+12356,158,3,125.30000000000001,3,At-Risk / Occasional
+12357,161,2,17.11,3,At-Risk / Occasional
+12358,159,7,361.17,0,Loyal Customers
+12359,92,8,412.58,0,Loyal Customers
+12360,213,2,35.81,1,Lapsed / Low-Value
+12361,20,29,3152.87,2,Champions / VIP
+12362,22,26,3088.4,2,Champions / VIP
+12363,24,18,2132.42,2,Champions / VIP
+12364,79,6,398.03000000000003,0,Loyal Customers
+12365,54,7,493.18,0,Loyal Customers
+12366,91,2,22.43,3,At-Risk / Occasional
+12367,129,8,321.08,0,Loyal Customers
+12368,46,14,1048.27,2,Champions / VIP
+12369,247,3,116.38,1,Lapsed / Low-Value
+12370,174,2,106.21,3,At-Risk / Occasional
+12371,45,9,720.63,0,Loyal Customers
+12372,76,6,502.3,0,Loyal Customers
+12373,6,13,911.9599999999999,2,Champions / VIP
+12374,43,13,917.5500000000001,2,Champions / VIP
+12375,4,31,3984.71,2,Champions / VIP
+12376,279,1,49.06,1,Lapsed / Low-Value
+12377,92,5,354.38,0,Loyal Customers
+12378,85,9,264.81,0,Loyal Customers
+12379,143,2,119.53,3,At-Risk / Occasional
+12380,110,9,464.08,0,Loyal Customers
+12381,306,1,69.46000000000001,1,Lapsed / Low-Value
+12382,194,3,61.45,3,At-Risk / Occasional
+12383,91,6,270.8,0,Loyal Customers
+12384,171,4,390.43,3,At-Risk / Occasional
+12385,167,1,63.33,3,At-Risk / Occasional
+12386,209,2,70.61,1,Lapsed / Low-Value
+12387,228,1,8.18,1,Lapsed / Low-Value
+12388,26,21,2963.73,2,Champions / VIP
+12389,185,2,44.44,3,At-Risk / Occasional
+12390,95,5,301.3,0,Loyal Customers
+12391,15,20,2757.65,2,Champions / VIP
+12392,53,5,340.36,0,Loyal Customers
+12393,90,4,233.51,0,Loyal Customers
+12394,20,24,3365.0099999999998,2,Champions / VIP
+12395,104,6,362.45,0,Loyal Customers
+12396,143,3,62.32,3,At-Risk / Occasional
+12397,62,15,763.82,2,Champions / VIP
+12398,135,4,162.38,3,At-Risk / Occasional
+12399,51,5,242.66,0,Loyal Customers
+12400,85,14,1112.11,2,Champions / VIP
+12401,201,1,35.72,1,Lapsed / Low-Value
+12402,191,2,19.33,1,Lapsed / Low-Value
+12403,32,22,2660.56,2,Champions / VIP
+12404,206,2,10.69,1,Lapsed / Low-Value
+12405,234,2,87.96000000000001,1,Lapsed / Low-Value
+12406,27,16,833.4300000000001,2,Champions / VIP
+12407,136,2,47.31,3,At-Risk / Occasional
+12408,9,29,2765.91,2,Champions / VIP
+12409,224,1,0.56,1,Lapsed / Low-Value
+12410,83,6,284.48,0,Loyal Customers
+12411,76,8,316.9,0,Loyal Customers
+12412,13,26,4249.85,2,Champions / VIP
+12413,155,2,85.58,3,At-Risk / Occasional
+12414,20,24,2559.3199999999997,2,Champions / VIP
+12415,30,17,1456.37,2,Champions / VIP
+12416,16,20,2814.72,2,Champions / VIP
+12417,87,3,46.84,3,At-Risk / Occasional
+12418,21,10,968.06,2,Champions / VIP
+12419,263,1,20.79,1,Lapsed / Low-Value
+12420,61,5,203.51,0,Loyal Customers
+12421,25,32,3859.42,2,Champions / VIP
+12422,10,32,4357.32,2,Champions / VIP
+12423,9,28,3919.27,2,Champions / VIP
+12424,92,7,276.53,0,Loyal Customers
+12425,74,3,78.98,3,At-Risk / Occasional
+12426,46,9,720.8299999999999,0,Loyal Customers
+12427,137,2,67.73,3,At-Risk / Occasional
+12428,14,21,3094.16,2,Champions / VIP
+12429,138,3,68.14999999999999,3,At-Risk / Occasional
+12430,277,2,93.35,1,Lapsed / Low-Value
+12431,87,3,127.97999999999999,3,At-Risk / Occasional
+12432,109,6,150.76,0,Loyal Customers
+12433,162,2,39.22,3,At-Risk / Occasional
+12434,7,32,3735.63,2,Champions / VIP
+12435,54,12,839.11,2,Champions / VIP
+12436,10,23,2869.82,2,Champions / VIP
+12437,112,5,246.66,0,Loyal Customers
+12438,109,3,136.3,3,At-Risk / Occasional
+12439,70,7,343.21000000000004,0,Loyal Customers
+12440,203,2,52.83,1,Lapsed / Low-Value
+12441,38,11,740.68,2,Champions / VIP
+12442,131,3,69.62,3,At-Risk / Occasional
+12443,20,13,870.45,2,Champions / VIP
+12444,33,10,540.67,0,Loyal Customers
+12445,121,3,94.25,3,At-Risk / Occasional
+12446,248,2,48.81,1,Lapsed / Low-Value
+12447,78,5,409.68,0,Loyal Customers
+12448,16,21,2739.33,2,Champions / VIP
+12449,164,4,150.01999999999998,3,At-Risk / Occasional
+12450,6,30,3838.63,2,Champions / VIP
+12451,129,3,52.37,3,At-Risk / Occasional
+12452,139,2,86.76,3,At-Risk / Occasional
+12453,41,15,1099.92,2,Champions / VIP
+12454,10,23,2562.66,2,Champions / VIP
+12455,35,17,1521.83,2,Champions / VIP
+12456,286,2,28.47,1,Lapsed / Low-Value
+12457,56,9,453.94,0,Loyal Customers
+12458,129,3,62.68,3,At-Risk / Occasional
+12459,65,4,120.56,0,Loyal Customers
+12460,141,6,144.42,0,Loyal Customers
+12461,4,29,3321.17,2,Champions / VIP
+12462,208,2,87.16,1,Lapsed / Low-Value
+12463,63,15,1193.4,2,Champions / VIP
+12464,35,8,448.33,0,Loyal Customers
+12465,78,9,612.74,0,Loyal Customers
+12466,44,8,523.27,0,Loyal Customers
+12467,191,2,20.13,1,Lapsed / Low-Value
+12468,27,18,2247.71,2,Champions / VIP
+12469,114,9,398.82,0,Loyal Customers
+12470,137,5,289.03000000000003,0,Loyal Customers
+12471,95,6,530.43,0,Loyal Customers
+12472,29,27,3588.7599999999998,2,Champions / VIP
+12473,16,31,4191.79,2,Champions / VIP
+12474,44,11,760.03,2,Champions / VIP
+12475,21,16,1467.7,2,Champions / VIP
+12476,116,5,203.96,0,Loyal Customers
+12477,64,9,508.88,0,Loyal Customers
+12478,65,7,229.62,0,Loyal Customers
+12479,120,6,366.03000000000003,0,Loyal Customers
+12480,93,5,174.91,0,Loyal Customers
+12481,9,16,1146.83,2,Champions / VIP
+12482,76,6,262.62,0,Loyal Customers
+12483,59,15,1129.91,2,Champions / VIP
+12484,20,31,3279.65,2,Champions / VIP
+12485,94,9,505.05,0,Loyal Customers
+12486,132,5,261.51,0,Loyal Customers
+12487,31,13,576.42,2,Champions / VIP
+12488,118,7,284.52,0,Loyal Customers
+12489,88,9,410.56,0,Loyal Customers
+12490,165,3,102.77,3,At-Risk / Occasional
+12491,92,5,251.95000000000002,0,Loyal Customers
+12492,69,7,421.17,0,Loyal Customers
+12493,43,16,1208.16,2,Champions / VIP
+12494,152,3,119.21,3,At-Risk / Occasional
+12495,77,6,221.24,0,Loyal Customers
+12496,63,8,375.87,0,Loyal Customers
+12497,94,9,397.36,0,Loyal Customers
+12498,94,4,124.00999999999999,0,Loyal Customers
+12499,94,9,392.76,0,Loyal Customers
+12500,248,3,190.62,1,Lapsed / Low-Value
+12501,115,3,65.15,3,At-Risk / Occasional
+12502,272,1,18.7,1,Lapsed / Low-Value
+12503,100,9,220.58,0,Loyal Customers
+12504,68,9,293.04,0,Loyal Customers
+12505,225,2,56.08,1,Lapsed / Low-Value
+12506,62,9,803.72,0,Loyal Customers
+12507,139,2,51.05,3,At-Risk / Occasional
+12508,147,9,386.89,0,Loyal Customers
+12509,22,19,2366.37,2,Champions / VIP
+12510,42,27,3077.66,2,Champions / VIP
+12511,195,3,56.3,3,At-Risk / Occasional
+12512,21,32,3525.32,2,Champions / VIP
+12513,29,14,697.54,2,Champions / VIP
+12514,51,13,949.12,2,Champions / VIP
+12515,40,15,1049.3999999999999,2,Champions / VIP
+12516,34,14,1080.59,2,Champions / VIP
+12517,169,3,115.67,3,At-Risk / Occasional
+12518,12,18,2264.67,2,Champions / VIP
+12519,156,3,108.03,3,At-Risk / Occasional
+12520,202,2,18.13,1,Lapsed / Low-Value
+12521,89,6,324.01,0,Loyal Customers
+12522,13,14,863.4300000000001,2,Champions / VIP
+12523,100,8,348.67,0,Loyal Customers
+12524,28,18,2051.09,2,Champions / VIP
+12525,83,7,467.66,0,Loyal Customers
+12526,174,1,59.14,3,At-Risk / Occasional
+12527,287,1,3.87,1,Lapsed / Low-Value
+12528,119,3,68.71000000000001,3,At-Risk / Occasional
+12529,59,17,1382.52,2,Champions / VIP
+12530,112,9,423.43,0,Loyal Customers
+12531,131,2,49.55,3,At-Risk / Occasional
+12532,128,7,447.86,0,Loyal Customers
+12533,82,9,416.73,0,Loyal Customers
+12534,22,29,3236.68,2,Champions / VIP
+12535,24,16,965.5500000000001,2,Champions / VIP
+12536,98,9,424.45,0,Loyal Customers
+12537,29,10,899.57,2,Champions / VIP
+12538,67,14,941.61,2,Champions / VIP
+12539,118,2,65.6,3,At-Risk / Occasional
+12540,241,2,71.6,1,Lapsed / Low-Value
+12541,147,5,201.77,3,At-Risk / Occasional
+12542,171,2,24.37,3,At-Risk / Occasional
+12543,258,2,42.57,1,Lapsed / Low-Value
+12544,6,33,3615.8,2,Champions / VIP
+12545,55,8,374.77,0,Loyal Customers
+12546,64,4,197.63,0,Loyal Customers
+12547,10,27,3382.21,2,Champions / VIP
+12548,122,3,121.53999999999999,3,At-Risk / Occasional
+12549,101,5,211.72,0,Loyal Customers
+12550,55,5,285.17,0,Loyal Customers
+12551,37,16,1265.39,2,Champions / VIP
+12552,30,17,1586.92,2,Champions / VIP
+12553,294,1,7.3,1,Lapsed / Low-Value
+12554,11,20,2484.69,2,Champions / VIP
+12555,26,10,836.1,2,Champions / VIP
+12556,32,12,958.4499999999999,2,Champions / VIP
+12557,73,5,360.8,0,Loyal Customers
+12558,97,4,154.74,0,Loyal Customers
+12559,59,6,336.27,0,Loyal Customers
+12560,5,25,2653.04,2,Champions / VIP
+12561,51,12,1200.57,2,Champions / VIP
+12562,169,3,65.62,3,At-Risk / Occasional
+12563,88,4,302.2,0,Loyal Customers
+12564,106,4,257.83000000000004,0,Loyal Customers
+12565,84,5,144.64,0,Loyal Customers
+12566,229,2,27.14,1,Lapsed / Low-Value
+12567,10,26,2700.39,2,Champions / VIP
+12568,140,4,97.82,3,At-Risk / Occasional
+12569,68,7,293.96999999999997,0,Loyal Customers
+12570,40,13,1005.41,2,Champions / VIP
+12571,234,3,92.59,1,Lapsed / Low-Value
+12572,86,4,207.65,0,Loyal Customers
+12573,189,2,60.92,3,At-Risk / Occasional
+12574,188,3,55.650000000000006,3,At-Risk / Occasional
+12575,79,8,406.87,0,Loyal Customers
+12576,231,2,123.69,1,Lapsed / Low-Value
+12577,97,3,260.44,0,Loyal Customers
+12578,162,3,118.33,3,At-Risk / Occasional
+12579,76,10,807.81,0,Loyal Customers
+12580,112,9,224.15,0,Loyal Customers
+12581,118,7,375.23,0,Loyal Customers
+12582,12,25,2749.87,2,Champions / VIP
+12583,89,9,364.85,0,Loyal Customers
+12584,253,1,15.47,1,Lapsed / Low-Value
+12585,96,6,321.39,0,Loyal Customers
+12586,40,12,1035.08,2,Champions / VIP
+12587,25,14,1214.35,2,Champions / VIP
+12588,34,12,855.17,2,Champions / VIP
+12589,16,28,3290.87,2,Champions / VIP
+12590,287,1,39.41,1,Lapsed / Low-Value
+12591,52,7,470.72,0,Loyal Customers
+12592,51,11,909.91,2,Champions / VIP
+12593,35,6,289.13,0,Loyal Customers
+12594,16,26,3195.39,2,Champions / VIP
+12595,27,10,701.65,2,Champions / VIP
+12596,130,2,50.94,3,At-Risk / Occasional
+12597,99,7,326.27,0,Loyal Customers
+12598,236,1,32.769999999999996,1,Lapsed / Low-Value
+12599,76,7,280.46999999999997,0,Loyal Customers
+12600,127,7,320.04,0,Loyal Customers
+12601,153,2,105.13,3,At-Risk / Occasional
+12602,237,1,31.46,1,Lapsed / Low-Value
+12603,161,3,103.56,3,At-Risk / Occasional
+12604,276,1,3.86,1,Lapsed / Low-Value
+12605,129,3,50.379999999999995,3,At-Risk / Occasional
+12606,97,3,141.25,3,At-Risk / Occasional
+12607,9,24,2752.64,2,Champions / VIP
+12608,84,3,70.01,3,At-Risk / Occasional
+12609,105,4,165.68,0,Loyal Customers
+12610,169,4,196.97,3,At-Risk / Occasional
+12611,72,8,489.2,0,Loyal Customers
+12612,212,1,32.3,1,Lapsed / Low-Value
+12613,208,2,72.38,1,Lapsed / Low-Value
+12614,20,14,889.45,2,Champions / VIP
+12615,198,2,57.41,1,Lapsed / Low-Value
+12616,149,2,57.02,3,At-Risk / Occasional
+12617,34,13,1094.84,2,Champions / VIP
+12618,24,25,3092.33,2,Champions / VIP
+12619,25,31,2631.89,2,Champions / VIP
+12620,101,2,12.42,3,At-Risk / Occasional
+12621,186,4,320.92,3,At-Risk / Occasional
+12622,271,1,16.689999999999998,1,Lapsed / Low-Value
+12623,64,7,276.36,0,Loyal Customers
+12624,287,2,7.56,1,Lapsed / Low-Value
+12625,73,7,335.76,0,Loyal Customers
+12626,112,2,61.34,3,At-Risk / Occasional
+12627,17,20,2587.42,2,Champions / VIP
+12628,49,6,213.79999999999998,0,Loyal Customers
+12629,215,2,40.67,1,Lapsed / Low-Value
+12630,244,1,4.72,1,Lapsed / Low-Value
+12631,121,3,71.3,3,At-Risk / Occasional
+12632,13,31,3067.53,2,Champions / VIP
+12633,97,9,565.65,0,Loyal Customers
+12634,12,28,3853.79,2,Champions / VIP
+12635,39,19,2367.67,2,Champions / VIP
+12636,120,9,238.27,0,Loyal Customers
+12637,187,2,55.31,3,At-Risk / Occasional
+12638,98,2,88.85000000000001,3,At-Risk / Occasional
+12639,200,2,10.68,1,Lapsed / Low-Value
+12640,184,2,84.86,3,At-Risk / Occasional
+12641,165,3,189.96,3,At-Risk / Occasional
+12642,22,33,4086.14,2,Champions / VIP
+12643,54,13,680.09,2,Champions / VIP
+12644,85,9,353.95,0,Loyal Customers
+12645,156,2,20.09,3,At-Risk / Occasional
+12646,22,29,3323.11,2,Champions / VIP
+12647,91,8,376.55,0,Loyal Customers
+12648,64,8,438.46,0,Loyal Customers
+12649,1,32,4031.75,2,Champions / VIP
+12650,166,7,272.46,0,Loyal Customers
+12651,99,3,117.86999999999999,3,At-Risk / Occasional
+12652,83,6,252.22,0,Loyal Customers
+12653,32,16,1040.36,2,Champions / VIP
+12654,190,3,75.86,3,At-Risk / Occasional
+12655,33,12,795.13,2,Champions / VIP
+12656,56,2,34.49,3,At-Risk / Occasional
+12657,25,14,975.76,2,Champions / VIP
+12658,113,6,391.86,0,Loyal Customers
+12659,101,5,293.28000000000003,0,Loyal Customers
+12660,40,11,554.17,0,Loyal Customers
+12661,155,3,113.32,3,At-Risk / Occasional
+12662,55,15,965.21,2,Champions / VIP
+12663,27,20,2877.25,2,Champions / VIP
+12664,16,9,757.48,2,Champions / VIP
+12665,120,3,84.93,3,At-Risk / Occasional
+12666,219,2,15.35,1,Lapsed / Low-Value
+12667,248,2,24.4,1,Lapsed / Low-Value
+12668,45,15,1425.05,2,Champions / VIP
+12669,99,9,462.82,0,Loyal Customers
+12670,20,27,4115.52,2,Champions / VIP
+12671,83,4,244.14,0,Loyal Customers
+12672,289,1,83.43,1,Lapsed / Low-Value
+12673,111,2,46.050000000000004,3,At-Risk / Occasional
+12674,89,8,258.13,0,Loyal Customers
+12675,68,9,284.61,0,Loyal Customers
+12676,261,1,23.86,1,Lapsed / Low-Value
+12677,77,8,264.79,0,Loyal Customers
+12678,7,19,2963.51,2,Champions / VIP
+12679,140,6,204.58,0,Loyal Customers
+12680,29,33,3930.61,2,Champions / VIP
+12681,65,14,1027.97,2,Champions / VIP
+12682,32,29,3390.2,2,Champions / VIP
+12683,74,4,113.58,0,Loyal Customers
+12684,43,8,211.21,0,Loyal Customers
+12685,93,11,745.34,0,Loyal Customers
+12686,109,7,242.13,0,Loyal Customers
+12687,264,1,31.419999999999998,1,Lapsed / Low-Value
+12688,145,3,111.54,3,At-Risk / Occasional
+12689,108,4,89.44,3,At-Risk / Occasional
+12690,61,16,948.91,2,Champions / VIP
+12691,137,3,111.72,3,At-Risk / Occasional
+12692,44,17,1306.65,2,Champions / VIP
+12693,42,16,1184.51,2,Champions / VIP
+12694,244,2,17.11,1,Lapsed / Low-Value
+12695,130,6,236.96,0,Loyal Customers
+12696,117,3,170.21,3,At-Risk / Occasional
+12697,64,5,280.81,0,Loyal Customers
+12698,65,5,270.73,0,Loyal Customers
+12699,28,10,538.02,0,Loyal Customers
+12700,60,10,447.12,0,Loyal Customers
+12701,32,14,921.07,2,Champions / VIP
+12702,38,11,836.87,2,Champions / VIP
+12703,186,3,70.76,3,At-Risk / Occasional
+12704,39,11,1053.59,2,Champions / VIP
+12705,117,5,234.69,0,Loyal Customers
+12706,182,2,68.33,3,At-Risk / Occasional
+12707,204,2,67.97,1,Lapsed / Low-Value
+12708,110,4,224.62,0,Loyal Customers
+12709,57,8,551.54,0,Loyal Customers
+12710,224,1,32.019999999999996,1,Lapsed / Low-Value
+12711,89,5,231.65,0,Loyal Customers
+12712,86,2,32.92,3,At-Risk / Occasional
+12713,228,2,32.29,1,Lapsed / Low-Value
+12714,113,2,53.2,3,At-Risk / Occasional
+12715,46,14,886.2,2,Champions / VIP
+12716,70,6,246.8,0,Loyal Customers
+12717,17,29,4271.35,2,Champions / VIP
+12718,57,7,453.24,0,Loyal Customers
+12719,298,1,11.07,1,Lapsed / Low-Value
+12720,38,4,166.54000000000002,0,Loyal Customers
+12721,76,5,125.89,0,Loyal Customers
+12722,17,28,3788.2599999999998,2,Champions / VIP
+12723,265,2,84.31,1,Lapsed / Low-Value
+12724,5,26,2546.69,2,Champions / VIP
+12725,7,34,3011.87,2,Champions / VIP
+12726,51,13,574.88,2,Champions / VIP
+12727,12,21,2737.07,2,Champions / VIP
+12728,165,5,244.01,3,At-Risk / Occasional
+12729,43,4,137.3,0,Loyal Customers
+12730,44,16,1248.05,2,Champions / VIP
+12731,10,33,4039.2599999999998,2,Champions / VIP
+12732,24,28,3300.67,2,Champions / VIP
+12733,77,8,234.09,0,Loyal Customers
+12734,27,25,3223.54,2,Champions / VIP
+12735,46,9,374.28,0,Loyal Customers
+12736,51,12,915.77,2,Champions / VIP
+12737,18,15,1313.32,2,Champions / VIP
+12738,115,7,513.37,0,Loyal Customers
+12739,74,5,252.65,0,Loyal Customers
+12740,20,23,2758.25,2,Champions / VIP
+12741,23,25,4076.42,2,Champions / VIP
+12742,140,3,54.510000000000005,3,At-Risk / Occasional
+12743,36,22,3479.25,2,Champions / VIP
+12744,98,5,343.58000000000004,0,Loyal Customers
+12745,58,4,267.62,0,Loyal Customers
+12746,67,10,733.71,0,Loyal Customers
+12747,132,7,383.03000000000003,0,Loyal Customers
+12748,145,3,124.46000000000001,3,At-Risk / Occasional
+12749,180,2,55.86,3,At-Risk / Occasional
+12750,35,16,1143.7,2,Champions / VIP
+12751,42,16,1291.98,2,Champions / VIP
+12752,112,11,735.65,0,Loyal Customers
+12753,99,4,135.36,0,Loyal Customers
+12754,69,7,254.42000000000002,0,Loyal Customers
+12755,27,14,1237.69,2,Champions / VIP
+12756,16,14,1456.72,2,Champions / VIP
+12757,211,1,35.04,1,Lapsed / Low-Value
+12758,11,30,3415.64,2,Champions / VIP
+12759,131,6,291.68,0,Loyal Customers
+12760,128,2,103.07000000000001,3,At-Risk / Occasional
+12761,50,10,665.95,0,Loyal Customers
+12762,21,20,2256.18,2,Champions / VIP
+12763,14,18,2735.51,2,Champions / VIP
+12764,238,1,33.98,1,Lapsed / Low-Value
+12765,14,30,3559.45,2,Champions / VIP
+12766,46,14,805.29,2,Champions / VIP
+12767,27,22,2469.75,2,Champions / VIP
+12768,15,20,3208.81,2,Champions / VIP
+12769,109,7,285.72,0,Loyal Customers
+12770,66,10,785.5699999999999,0,Loyal Customers
+12771,99,6,285.65,0,Loyal Customers
+12772,88,4,299.39,0,Loyal Customers
+12773,144,2,47.699999999999996,3,At-Risk / Occasional
+12774,6,30,4614.08,2,Champions / VIP
+12775,73,3,82.54,3,At-Risk / Occasional
+12776,82,7,442.61,0,Loyal Customers
+12777,29,10,602.45,0,Loyal Customers
+12778,105,3,164.06,3,At-Risk / Occasional
+12779,196,3,93.01,3,At-Risk / Occasional
+12780,42,10,834.6500000000001,2,Champions / VIP
+12781,240,1,31.75,1,Lapsed / Low-Value
+12782,120,6,150.84,0,Loyal Customers
+12783,150,5,65.01,3,At-Risk / Occasional
+12784,314,1,8.16,1,Lapsed / Low-Value
+12785,89,7,260.64,0,Loyal Customers
+12786,176,2,50.85,3,At-Risk / Occasional
+12787,62,14,993.71,2,Champions / VIP
+12788,187,2,14.780000000000001,1,Lapsed / Low-Value
+12789,134,6,320.49,0,Loyal Customers
+12790,43,13,879.9499999999999,2,Champions / VIP
+12791,107,6,376.63,0,Loyal Customers
+12792,43,17,1236.15,2,Champions / VIP
+12793,31,19,2554.09,2,Champions / VIP
+12794,13,31,3377.54,2,Champions / VIP
+12795,41,17,1393.5,2,Champions / VIP
+12796,17,31,3093.94,2,Champions / VIP
+12797,26,10,567.9300000000001,0,Loyal Customers
+12798,175,3,192.24,3,At-Risk / Occasional
+12799,137,2,71.50999999999999,3,At-Risk / Occasional
+12800,131,2,16.18,3,At-Risk / Occasional
+12801,49,17,1050.05,2,Champions / VIP
+12802,168,3,83.96,3,At-Risk / Occasional
+12803,46,9,305.6,0,Loyal Customers
+12804,23,32,4187.06,2,Champions / VIP
+12805,23,31,4035.37,2,Champions / VIP
+12806,69,7,221.78,0,Loyal Customers
+12807,30,10,632.09,0,Loyal Customers
+12808,130,4,240.81,0,Loyal Customers
+12809,288,1,2.23,1,Lapsed / Low-Value
+12810,13,22,3398.46,2,Champions / VIP
+12811,3,25,3117.39,2,Champions / VIP
+12812,231,2,22.71,1,Lapsed / Low-Value
+12813,50,6,345.44,0,Loyal Customers
+12814,20,24,2823.85,2,Champions / VIP
+12815,168,2,76.98,3,At-Risk / Occasional
+12816,145,2,131.28,3,At-Risk / Occasional
+12817,121,6,248.29000000000002,0,Loyal Customers
+12818,51,8,403.19,0,Loyal Customers
+12819,32,10,876.92,2,Champions / VIP
+12820,27,20,2620.06,2,Champions / VIP
+12821,104,4,173.59,0,Loyal Customers
+12822,26,12,1183.48,2,Champions / VIP
+12823,130,5,405.38,0,Loyal Customers
+12824,134,3,123.59,3,At-Risk / Occasional
+12825,10,27,3550.45,2,Champions / VIP
+12826,58,4,261.33,0,Loyal Customers
+12827,24,10,577.33,0,Loyal Customers
+12828,151,2,37.85,3,At-Risk / Occasional
+12829,42,17,971.91,2,Champions / VIP
+12830,72,5,221.57999999999998,0,Loyal Customers
+12831,82,6,290.34,0,Loyal Customers
+12832,42,7,301.74,0,Loyal Customers
+12833,75,9,507.89,0,Loyal Customers
+12834,182,3,72.96000000000001,3,At-Risk / Occasional
+12835,57,9,354.55,0,Loyal Customers
+12836,115,3,114.48,3,At-Risk / Occasional
+12837,273,2,30.020000000000003,1,Lapsed / Low-Value
+12838,129,7,358.85999999999996,0,Loyal Customers
+12839,93,6,294.98,0,Loyal Customers
+12840,15,23,3019.55,2,Champions / VIP
+12841,165,2,71.15,3,At-Risk / Occasional
+12842,111,5,256.23,0,Loyal Customers
+12843,116,5,264.71,0,Loyal Customers
+12844,16,31,3738.18,2,Champions / VIP
+12845,208,2,41.07,1,Lapsed / Low-Value
+12846,96,6,187.10000000000002,0,Loyal Customers
+12847,53,7,283.52,0,Loyal Customers
+12848,22,33,3728.24,2,Champions / VIP
+12849,318,1,37.02,1,Lapsed / Low-Value
+12850,70,11,688.28,0,Loyal Customers
+12851,25,11,806.8299999999999,2,Champions / VIP
+12852,164,3,55.849999999999994,3,At-Risk / Occasional
+12853,250,2,32.55,1,Lapsed / Low-Value
+12854,43,17,1264.89,2,Champions / VIP
+12855,119,4,192.54,0,Loyal Customers
+12856,90,3,114.82,3,At-Risk / Occasional
+12857,98,3,40.43,3,At-Risk / Occasional
+12858,131,9,418.09000000000003,0,Loyal Customers
+12859,116,6,278.06,0,Loyal Customers
+12860,144,2,33.34,3,At-Risk / Occasional
+12861,191,3,134.23000000000002,3,At-Risk / Occasional
+12862,133,2,113.65,3,At-Risk / Occasional
+12863,48,8,352.76,0,Loyal Customers
+12864,20,20,2416.48,2,Champions / VIP
+12865,223,1,6.4,1,Lapsed / Low-Value
+12866,90,2,11.15,3,At-Risk / Occasional
+12867,72,3,137.55,0,Loyal Customers
+12868,16,29,3094.46,2,Champions / VIP
+12869,14,14,957.8,2,Champions / VIP
+12870,102,3,55.019999999999996,3,At-Risk / Occasional
+12871,16,34,3218.97,2,Champions / VIP
+12872,292,1,38.86,1,Lapsed / Low-Value
+12873,102,4,189.75,0,Loyal Customers
+12874,174,3,125.50999999999999,3,At-Risk / Occasional
+12875,118,2,110.34000000000002,3,At-Risk / Occasional
+12876,118,6,272.51,0,Loyal Customers
+12877,63,17,1200.05,2,Champions / VIP
+12878,172,4,141.65,3,At-Risk / Occasional
+12879,103,9,492.08000000000004,0,Loyal Customers
+12880,135,6,209.07999999999998,0,Loyal Customers
+12881,25,8,444.91,0,Loyal Customers
+12882,226,1,6.99,1,Lapsed / Low-Value
+12883,105,4,155.44,0,Loyal Customers
+12884,69,9,748.88,0,Loyal Customers
+12885,98,6,283.62,0,Loyal Customers
+12886,74,4,190.98,0,Loyal Customers
+12887,28,24,2441.99,2,Champions / VIP
+12888,29,12,865.28,2,Champions / VIP
+12889,63,5,286.86,0,Loyal Customers
+12890,37,12,878.37,2,Champions / VIP
+12891,312,1,29.46,1,Lapsed / Low-Value
+12892,62,16,993.05,2,Champions / VIP
+12893,18,25,2711.69,2,Champions / VIP
+12894,100,3,98.26,3,At-Risk / Occasional
+12895,165,2,115.67,3,At-Risk / Occasional
+12896,43,11,1003.75,2,Champions / VIP
+12897,36,17,1413.1299999999999,2,Champions / VIP
+12898,57,14,801.16,2,Champions / VIP
+12899,43,8,340.59999999999997,0,Loyal Customers
